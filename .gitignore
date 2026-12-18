@@ -1,0 +1,21 @@
+# Visual Studio
+.vs/
+.vscode/
+
+# .NET build files
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+
+# Secrets
+.env
+.env.*
+!.env.example
+appsettings.Development.json
+appsettings.Production.json
+
+# Logs
+*.log
